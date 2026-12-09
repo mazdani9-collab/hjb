@@ -1,0 +1,21 @@
+{
+  "skill_name": "Turnaround",
+  "total_steps": 3,
+  "output": "turnaround_breakdown.mp4",
+  "music": null,
+  "segments": [
+    {"clip": "clips/full.mp4", "start": 0, "end": 2.5, "title": "POST + TURN FADE"},
+    {"clip": "clips/full.mp4", "start": 0.5, "end": 1.6, "speed": 0.5, "step": 1,
+     "annotations": [{"type": "label", "at": [560, 1480], "text": "Back down"}]},
+    {"clip": "clips/full.mp4", "start": 1.6, "end": 2.4, "speed": 0.5, "step": 2, "freeze": 0.6,
+     "annotations": [{"type": "ring", "at": [700, 640]},
+                     {"type": "foot", "at": [700, 1430]},
+                     {"type": "arrow", "from": [820, 1440], "to": [680, 1320], "curve": 0.3},
+                     {"type": "label", "at": [540, 1520], "text": "Pivot & turn"}]},
+    {"clip": "clips/full.mp4", "start": 2.4, "end": 3.4, "speed": 0.5, "step": 3,
+     "annotations": [{"type": "ring", "at": [770, 400]},
+                     {"type": "arrow", "from": [700, 330], "to": [300, 340], "curve": 0.4},
+                     {"type": "label", "at": [80, 1520], "text": "Fade & release"}]},
+    {"clip": "clips/full.mp4", "start": 0, "end": 4.5}
+  ]
+}
